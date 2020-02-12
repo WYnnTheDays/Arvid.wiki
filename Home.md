@@ -29,7 +29,15 @@ NVMe
 
 ## Network
 
+<<<<<<< HEAD
 ## Parallel framework
 
 ### pipeline
 ### usage of function pointer
+=======
+
+## Paradigm
+### Parallel Framework
+### Messaging pattern
+[About Messaging pattern](https://github.com/WYnnTheDays/Arvid/wiki/Messaging)
+>>>>>>> ade3b8005627d29dc52cd0ecca40615473bdcb35
