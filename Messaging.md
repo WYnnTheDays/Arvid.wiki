@@ -1,2 +1,3 @@
-Paradigm
+Messaging Model
 ==
+
